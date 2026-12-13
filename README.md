@@ -18,9 +18,10 @@ AI adoption is speeding up, but most companies still don't know where to begin. 
 | 3 | Does company size matter? | **55% of large firms use AI vs 17% of small firms**, and the gap is widening. |
 | 4 | Which job groups use AI the most? | **Computer & Mathematical jobs account for 39.5% of AI conversations** in the Anthropic data, followed by Education (11.0%), Creative/Media (9.4%) and Office & Admin (7.0%). |
 | 5 | Augment or automate? | **20 of 22 job groups use AI mainly to augment people.** Only Production and Protective Service lean towards automation. |
-| 6 | Where should companies start? | **1,227 of 3,374 tasks (36%)** are high-usage, high-augmentation "start here" tasks, mostly analysing data, writing and editing, and explaining and advising. That is above the ~25% you would expect if usage and augmentation were unrelated, which suggests tasks used heavily with AI also tend to be augmentation tasks. |
+| 6 | Where should companies start? | **1,227 of 3,374 tasks (36%)** are high-usage, high-augmentation "start here" tasks, mostly analysing data, writing and editing, and explaining and advising. |
 | 7 | How many companies are considering AI? | **11.1% of EU enterprises considered using AI but haven't started** (up from 6.5% in 2023). |
 | 8 | Do companies build AI in-house? | **2.8% of EU enterprises develop AI with their own employees** (large firms 13.9%, small firms 2.0%). |
+| 9 | Are heavily used tasks also augmentation tasks? | **Yes: AI usage and augmentation are strongly correlated (Spearman ρ = 0.70).** The more a task is done with AI, the more AI works *with* people rather than instead of them. That explains why 36% of tasks qualify as "start here", well above the ~25% expected if the two were unrelated. |
 
 **Recommendation for HR:** start where AI works as a co-pilot. That means analysis, writing and advisory tasks inside existing roles. Train people to work *with* AI rather than planning to replace them, especially in small and medium firms, which are falling behind. Since very few firms build AI in-house, upskilling staff to use existing tools is the realistic path.
 
