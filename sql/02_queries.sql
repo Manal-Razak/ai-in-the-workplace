@@ -95,17 +95,14 @@ SELECT major_title,
 FROM ranked
 GROUP BY major_title
 ORDER BY start_tasks DESC;
--- Finding: 1,227 of 3,374 tasks (36%) are good places to start: high AI usage,
--- high augmentation, and more augmentation than automation.
--- They're spread across almost every job group, not just tech:
---   Computer & Math (198), Life Sciences (168), Business & Finance (115),
---   Healthcare Practitioners (109), Education (106).
--- The common thread: analysing data, writing and editing, explaining and advising.
--- These are tasks where AI helps people think faster without taking over the judgement.
--- Takeaway for HR: start with analysis, writing and advisory tasks within existing roles,
--- and train staff to use AI as a co-pilot there first.
--- Caveat: some examples land in unexpected groups (e.g. "data mining" under Office & Admin)
--- because O*NET mixes 2010 and 2019 SOC codes. That's listed as a next step (crosswalk).
+-- Finding: 764 of 3,374 tasks (23%) are good places to start: above-median AI usage,
+-- above-median augmentation share (among classified conversations), and more augmentation than automation.
+-- Led by Life Sciences (121), Computer & Math (117), Healthcare Practitioners (79),
+-- Education (76) and Business & Finance (65).
+-- Common thread: analysing data, explaining and advising, tutoring.
+-- Takeaway for HR: start with analysis, advisory and teaching tasks within existing roles.
+-- Method note: raw augmentation is biased low for rare tasks (more unclassified conversations),
+-- so augmentation / (augmentation + automation) is used instead.
 
 
 -- Q7: How many companies are considering AI but have not started yet? (EU-27, by year)
