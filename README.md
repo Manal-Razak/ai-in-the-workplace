@@ -21,7 +21,7 @@ AI adoption is speeding up, but most companies still don't know where to begin. 
 | 6 | Where should companies start? | **1,227 of 3,374 tasks (36%)** are high-usage, high-augmentation "start here" tasks, mostly analysing data, writing and editing, and explaining and advising. |
 | 7 | How many companies are considering AI? | **11.1% of EU enterprises considered using AI but haven't started** (up from 6.5% in 2023). |
 | 8 | Do companies build AI in-house? | **2.8% of EU enterprises develop AI with their own employees** (large firms 13.9%, small firms 2.0%). |
-| 9 | Are heavily used tasks also augmentation tasks? | **Yes: AI usage and augmentation are strongly correlated (Spearman ρ = 0.70).** The more a task is done with AI, the more AI works *with* people rather than instead of them. That explains why 36% of tasks qualify as "start here", well above the ~25% expected if the two were unrelated. |
+| 9 | Method check | Raw augmentation shares are biased for low-usage tasks, because more of their conversations are unclassified (ρ = 0.89 between usage and the classified share). Using augmentation among classified conversations only, usage and augmentation are barely related (ρ = −0.17). The "start here" flag uses this adjusted share. |
 
 **Recommendation for HR:** start where AI works as a co-pilot. That means analysis, writing and advisory tasks inside existing roles. Train people to work *with* AI rather than planning to replace them, especially in small and medium firms, which are falling behind. Since very few firms build AI in-house, upskilling staff to use existing tools is the realistic path.
 
